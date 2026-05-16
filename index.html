@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Links</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .profile-container {
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            border: 2px solid #30363d;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #f0f6fc;
+            margin-bottom: 8px;
+        }
+
+        p {
+            font-size: 14px;
+            color: #8b949e;
+            margin-bottom: 32px;
+        }
+
+        .links-area {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-card {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            background-color: #21262d;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            color: #c9d1d9;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .link-card:hover {
+            background-color: #30363d;
+            border-color: #8b949e;
+            color: #f0f6fc;
+            transform: translateY(-2px);
+        }
+
+        .featured {
+            background-color: #238636;
+            border-color: #2ea44f;
+            color: #ffffff;
+        }
+
+        .featured:hover {
+            background-color: #2ea44f;
+            border-color: #3fb950;
+            color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-container">
+        <img class="profile-img" src="foto.png" alt="Foto de Perfil">
+        
+        <h1>Enzo Schubach</h1>
+        <p>Sistemas de Informação — UNEB</p>
+
+        <div class="links-area">
+            <a href="LINK_ARTIGO" class="link-card featured" target="_blank">📄 Artigo Completo</a>
+            
+            <a href="https://www.acso.uneb.br/acso/index.html" class="link-card" target="_blank">🤖 Site do ACSO</a>
+            <a href="https://github.com/enzoschubach" class="link-card" target="_blank">💻 Meu GitHub</a>
+            <a href="www.linkedin.com/in/enzo-schubach" class="link-card" target="_blank">👔 LinkedIn</a>
+            <a href="enzoschubachcasanova@gmail.com" class="link-card">✉️ Contato por E-mail</a>
+        </div>
+    </div>
+
+</body>
+</html>
